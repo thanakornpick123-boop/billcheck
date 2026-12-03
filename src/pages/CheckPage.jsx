@@ -11,7 +11,7 @@ import {
   Smartphone,
   Wallet,
 } from 'lucide-react'
-import { isDemoMode, supabase } from '../lib/supabase'
+import { supabase } from '../lib/supabase'
 import { formatPhone, isValidThaiPhone, normalizePhone } from '../lib/phone'
 import {
   daysLate,
@@ -29,7 +29,6 @@ import {
   Button,
   Card,
   ConfigNotice,
-  DemoBanner,
   EmptyState,
   Field,
   Input,
@@ -109,7 +108,6 @@ export default function CheckPage() {
           </p>
         </div>
 
-        {isDemoMode && <DemoBanner className="mt-6" hint="ลองเบอร์ 081-234-5678" />}
         {!supabase && <ConfigNotice className="mt-6" />}
 
         <form
